@@ -1,4 +1,14 @@
-# LEGO World Online Prototype 🧱✨
+# LEGO World Online 🧱✨
+
+**Build with LEGO bricks anywhere in 3D — right in your browser, with zero installs and zero limits.**
+
+<p align="center">
+  <a href="https://opbagya.github.io/lego-world-online/"><strong>Play Live (opbagya.github.io/lego-world-online)</strong></a>
+</p>
+
+<p align="center">
+  <img src="assets/lego-world-online-snapshot.png" alt="LEGO World Online 3D Builder Snapshot" width="840" />
+</p>
 
 An interactive 3D web-based LEGO builder and multiplayer playground built with vanilla HTML5, CSS3 3D transforms, and JavaScript.
 
